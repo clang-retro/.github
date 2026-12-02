@@ -6,12 +6,13 @@ CP/M, classic Mac OS, Mac OS X, NeXTSTEP, AmigaOS, Atari TOS, 6502 systems and
 classic UNIX. Each SDK gives a C library, system headers, examples and tests.
 Tests run in emulators.
  
-## Compilers and linkers
+## Compilers, Linkers, Standard Libraries
  
 | Repository | Description |
 | --- | --- |
 | [llvm](https://github.com/clang-retro/llvm) | LLVM and clang with 16-bit and 32-bit targets for retro systems: DOS, 16-bit Windows, OS/2, CP/M, classic Mac OS (68k and PowerPC), AmigaOS, Atari TOS, Z80 and more. |
 | [JWlink](https://github.com/clang-retro/JWlink) | JWlink linker for OMF, COFF and ELF objects. It makes DOS, Windows, OS/2 and VxD binaries. clang-retro uses it for its 16-bit targets. |
+| [picolibc](https://github.com/clang-retro/picolibc) | Picolibc C library with system layers for retro targets: DOS, Windows, OS/2, CP/M, AmigaOS, Atari TOS, IRIX, Solaris and BSD. |
  
 ## Platform SDKs
  
@@ -44,7 +45,6 @@ Tests run in emulators.
  
 | Repository | Description |
 | --- | --- |
-| [picolibc](https://github.com/clang-retro/picolibc) | Picolibc C library with system layers for retro targets: DOS, Windows, OS/2, CP/M, AmigaOS, Atari TOS, IRIX, Solaris and BSD. |
 | [unicows](https://github.com/clang-retro/unicows) | Free replacement for the Microsoft Layer for Unicode (unicows.dll). It lets Unicode programs run on Windows 95, 98 and ME. |
 | [opencow](https://github.com/clang-retro/opencow) | Archive of Opencow, an open-source Microsoft Layer for Unicode. clang-retro/unicows replaces it. |
  
