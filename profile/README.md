@@ -21,8 +21,7 @@ The [clang-retro website](https://clang-retro.github.io/) has the full documenta
 
 | Repository | Description |
 | --- | --- |
-| [llvm](https://github.com/clang-retro/llvm) | LLVM and clang with 16-bit and 32-bit targets for retro systems: DOS, 16-bit Windows, OS/2, CP/M, classic Mac OS (68k and PowerPC), AmigaOS, Atari TOS, Z80 and more. |
-| [JWlink](https://github.com/clang-retro/JWlink) | JWlink linker for OMF, COFF and ELF objects. It makes DOS, Windows, OS/2 and VxD binaries. clang-retro uses it for its 16-bit targets. |
+| [llvm](https://github.com/clang-retro/llvm) | LLVM and clang with 16-bit and 32-bit targets for retro systems: DOS, 16-bit Windows, OS/2, CP/M, classic Mac OS (68k and PowerPC), AmigaOS, Atari TOS, Z80 and more. Its lld links DOS, Windows, OS/2 and VxD binaries. |
 | [picolibc](https://github.com/clang-retro/picolibc) | Picolibc C library with system layers for retro targets: DOS, Windows, OS/2, CP/M, AmigaOS, Atari TOS, IRIX, Solaris and BSD. |
 
 ## SDKs for DOS, Windows, OS/2 and CP/M
