@@ -72,7 +72,7 @@ documentation.
 
 | Repository | Description |
 | --- | --- |
-| [softgl](https://github.com/clang-retro/softgl) | Software renderer for OpenGL 1.1 with GLU 1.3, on the design of the Windows NT opengl32.dll. It runs on a 68000 without a floating-point unit. |
+| [softgl](https://github.com/clang-retro/softgl) | Software renderer for OpenGL 3.0, OpenGL ES 2.0, GLU 1.3 and IRIS GL, on the design of the Windows NT opengl32.dll. It runs on a 68000 without a floating-point unit. |
 | [softgfx](https://github.com/clang-retro/softgfx) | Clean-room implementation of WinG, DirectDraw, Direct3D, DirectInput, DirectSound, DirectPlay and Glide 2.x for Linux, Mac OS X, Windows 3.x and DOS. |
 | [consoleui](https://github.com/clang-retro/consoleui) | Full-screen libraries for 16-bit DOS programs made with clang-retro: BGI, Microsoft C graphics, Fastgraph, PDCurses, Character Windows, TCXL and Turbo Vision. |
 | [softqd3d](https://github.com/clang-retro/softqd3d) | QuickDraw 3D for the classic Mac OS, from Quesa. It draws with Apple OpenGL on PowerPC and with softgl on 68k Macs. |
