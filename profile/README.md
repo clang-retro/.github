@@ -21,7 +21,6 @@ documentation.
 | --- | --- |
 | [llvm](https://github.com/clang-retro/llvm) | LLVM and clang with 16-bit and 32-bit targets for retro systems: DOS, 16-bit Windows, OS/2, CP/M, classic Mac OS (68k and PowerPC), AmigaOS, Atari TOS, Z80 and more. Its lld links DOS, Windows, OS/2 and VxD binaries. |
 | [picolibc](https://github.com/clang-retro/picolibc) | Picolibc C library with system layers for retro targets: DOS, Windows, OS/2, CP/M, AmigaOS, Atari TOS, IRIX, Solaris and BSD. |
-| [JWlink](https://github.com/clang-retro/JWlink) | JWlink linker for OMF, COFF and ELF objects. It makes DOS, Windows, OS/2 and VxD binaries. clang-retro uses it for its 16-bit targets. |
 | [toolchain](https://github.com/clang-retro/toolchain) | Builds the clang-retro compiler and the full toolchain packages for Linux and Windows, and publishes them each night. |
 
 ## SDKs for DOS, Windows, OS/2 and CP/M
@@ -84,6 +83,7 @@ documentation.
 | Repository | Description |
 | --- | --- |
 | [unicows](https://github.com/clang-retro/unicows) | Free replacement for the Microsoft Layer for Unicode (unicows.dll). It lets Unicode programs run on Windows 95, 98 and ME. |
+| [JWlink](https://github.com/clang-retro/JWlink) | Archive of the JWlink linker. The lld of clang-retro/llvm now links the DOS, Windows, OS/2 and VxD binaries. |
 | [opencow](https://github.com/clang-retro/opencow) | Archive of Opencow, an open-source Microsoft Layer for Unicode. clang-retro/unicows replaces it. |
 | [tinygo](https://github.com/clang-retro/tinygo) | TinyGo, the Go compiler for small places, built with clang-retro. It runs Go programs on AmigaOS and 32-bit DOS. |
 | [rarkit](https://github.com/clang-retro/rarkit) | Small, portable archiver for RAR 1.5 to 5.0 archives, written in C. |
