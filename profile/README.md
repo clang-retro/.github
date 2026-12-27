@@ -3,19 +3,17 @@
 [![built with clang-retro](https://clang-retro.github.io/assets/brand/badges/built-with.svg)](https://clang-retro.github.io/)
 
 clang-retro adds 16-bit and 32-bit targets for retro systems to LLVM and clang.
-You can compile modern C and C++ for DOS, Windows 1.x to Windows 11, Windows CE,
+You can compile current C and C++ for DOS, Windows 1.x to Windows 11, Windows CE,
 OS/2, CP/M, classic Mac OS, Mac OS X, NeXTSTEP, AmigaOS, Atari TOS, Philips CD-i,
 classic UNIX, the Game Boy family, Nintendo DS, the original Xbox and 6502 systems.
-Each SDK has a C library, system headers, examples and tests. Tests run in emulators.
-You can redistribute all of the SDK files. They do not use files from the vendor SDKs.
+Each SDK has a C library, system headers, examples and tests. The tests
+run in emulators. You can redistribute all of the SDK files. They do not
+use files from the vendor SDKs.
 
-Install the compiler and an SDK with one command (Linux x86_64):
-
-```sh
-curl -fsSL https://clang-retro.github.io/install.sh | sh -s -- dos
-```
-
-The [clang-retro website](https://clang-retro.github.io/) has the full documentation.
+To get started, [install the compiler and an SDK](https://clang-retro.github.io/toolchain/install/).
+One command installs them on Linux. The
+[clang-retro website](https://clang-retro.github.io/) has all of the
+documentation.
 
 ## Compiler, linker and C library
 
@@ -23,6 +21,7 @@ The [clang-retro website](https://clang-retro.github.io/) has the full documenta
 | --- | --- |
 | [llvm](https://github.com/clang-retro/llvm) | LLVM and clang with 16-bit and 32-bit targets for retro systems: DOS, 16-bit Windows, OS/2, CP/M, classic Mac OS (68k and PowerPC), AmigaOS, Atari TOS, Z80 and more. Its lld links DOS, Windows, OS/2 and VxD binaries. |
 | [picolibc](https://github.com/clang-retro/picolibc) | Picolibc C library with system layers for retro targets: DOS, Windows, OS/2, CP/M, AmigaOS, Atari TOS, IRIX, Solaris and BSD. |
+| [toolchain](https://github.com/clang-retro/toolchain) | Builds the clang-retro compiler and the full toolchain packages for Linux and Windows, and publishes them each night. |
 
 ## SDKs for DOS, Windows, OS/2 and CP/M
 
@@ -76,6 +75,7 @@ The [clang-retro website](https://clang-retro.github.io/) has the full documenta
 | [softgl](https://github.com/clang-retro/softgl) | Software renderer for OpenGL 1.1 with GLU 1.3, on the design of the Windows NT opengl32.dll. It runs on a 68000 without a floating-point unit. |
 | [softgfx](https://github.com/clang-retro/softgfx) | Clean-room implementation of WinG, DirectDraw, Direct3D, DirectInput, DirectSound, DirectPlay and Glide 2.x for Linux, Mac OS X, Windows 3.x and DOS. |
 | [consoleui](https://github.com/clang-retro/consoleui) | Full-screen libraries for 16-bit DOS programs made with clang-retro: BGI, Microsoft C graphics, Fastgraph, PDCurses, Character Windows, TCXL and Turbo Vision. |
+| [softqd3d](https://github.com/clang-retro/softqd3d) | QuickDraw 3D for the classic Mac OS, from Quesa. It draws with Apple OpenGL on PowerPC and with softgl on 68k Macs. |
 | [mfc](https://github.com/clang-retro/mfc) | Independent implementation of the Microsoft Foundation Classes (MFC) API. It builds MFC programs with clang or MinGW-w64, without Visual C++. Supports Linux, Mac OS X, Windows, Haiku and more. |
 
 ## Other libraries and templates
@@ -83,7 +83,10 @@ The [clang-retro website](https://clang-retro.github.io/) has the full documenta
 | Repository | Description |
 | --- | --- |
 | [unicows](https://github.com/clang-retro/unicows) | Free replacement for the Microsoft Layer for Unicode (unicows.dll). It lets Unicode programs run on Windows 95, 98 and ME. |
+| [JWlink](https://github.com/clang-retro/JWlink) | Archive of the JWlink linker. The lld of clang-retro/llvm now links the DOS, Windows, OS/2 and VxD binaries. |
 | [opencow](https://github.com/clang-retro/opencow) | Archive of Opencow, an open-source Microsoft Layer for Unicode. clang-retro/unicows replaces it. |
+| [tinygo](https://github.com/clang-retro/tinygo) | TinyGo, the Go compiler for small places, built with clang-retro. It runs Go programs on AmigaOS and 32-bit DOS. |
+| [rarkit](https://github.com/clang-retro/rarkit) | Small, portable archiver for RAR 1.5 to 5.0 archives, written in C. |
 | [cmake-template](https://github.com/clang-retro/cmake-template) | Blank CMake project for clang-retro. Set the platform, and it builds a program for DOS, Windows, AmigaOS, Atari ST, Mac OS X, AIX and more. |
 
 ## Website
