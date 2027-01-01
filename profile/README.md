@@ -1,6 +1,7 @@
 # clang-retro
 
 [![built with clang-retro](https://clang-retro.github.io/assets/brand/badges/built-with.svg)](https://clang-retro.github.io/)
+[![maintained by Neo-Desktop](https://raw.githubusercontent.com/Neo-Desktop/Neo-Desktop/main/brand/neo-desktop-tag.svg)](https://github.com/Neo-Desktop)
 
 clang-retro adds 16-bit and 32-bit targets for retro systems to LLVM and clang.
 You can compile current C and C++ for DOS, Windows 1.x to Windows 11, Windows CE,
